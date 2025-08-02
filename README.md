@@ -1,1 +1,1 @@
-# bajaj_hackrx
+# RAG-HackRx-API
